@@ -49,7 +49,7 @@ Section 1.4 provides an outline of the proof. Sections 2 and 3 can be read indep
 
 ## Acknowledgements
 
-We thank Antonios Zitridis and two anonymous individuals for useful mathematical discussions. We also thank Thibault "Tibo" Sottiaux for providing usage resets throughout this project.
+We thank two anonymous individuals for helpful mathematical discussions. We also thank Thibault "Tibo" Sottiaux for providing usage resets throughout this project.
 
 Shield: [![CC BY 4.0][cc-by-shield]][cc-by]
 
